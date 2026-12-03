@@ -49,7 +49,6 @@
       color: #ffffff;
       font-family: 'Inter', sans-serif;
       overflow-x: hidden;
-      selection-background-color: #e50914;
     }
 
     ::selection {
@@ -167,13 +166,21 @@
       transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    /* Subtle Pulse */
+    /* Subtle Pulse & Spin */
     @keyframes pulseGlow {
       0%, 100% { opacity: 0.65; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.04); }
     }
     .animate-pulse-glow {
       animation: pulseGlow 4s ease-in-out infinite;
+    }
+
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .animate-slow-spin {
+      animation: slowSpin 24s linear infinite;
     }
 
     /* Preloader Transition */
@@ -203,7 +210,7 @@
     </div>
 
     <div class="my-auto text-center px-4">
-      <p class="font-mono text-xs sm:text-sm uppercase tracking-[0.3em] text-crimson mb-3 animate-pulse">INITIALIZING NEURAL INTERFACE</p>
+      <p class="font-mono text-xs sm:text-sm uppercase tracking-[0.3em] text-crimson mb-3 animate-pulse">INITIALIZING INTELLIGENCE INTERFACE</p>
       <h2 class="font-heading font-bold text-lg sm:text-2xl md:text-3xl tracking-[0.18em] uppercase text-white/95">
         EVERY LINE OF CODE DRIVES IMPACT
       </h2>
@@ -213,8 +220,8 @@
     </div>
 
     <div class="flex items-center justify-between font-mono text-[11px] text-silver/60 uppercase tracking-widest">
-      <span>VIVEK SHARMA // PORTFOLIO v2.6</span>
-      <span>LPU • CSE DATA SCIENCE</span>
+      <span>VIVEK SHARMA // EXECUTIVE PORTFOLIO</span>
+      <span>AI • DATA SCIENCE • STRATEGY</span>
     </div>
   </div>
 
@@ -295,7 +302,7 @@
             <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-crimson/10 border border-crimson/35">
               <span class="w-2 h-2 rounded-full bg-crimson animate-ping"></span>
               <span class="font-mono text-[11px] sm:text-xs uppercase tracking-[0.2em] text-crimsonBright font-semibold">
-                DATA SCIENTIST • AI/ML ENGINEER • DIGITAL STRATEGIST
+                AI/ML ENGINEER • DATA SCIENTIST • DIGITAL STRATEGIST
               </span>
             </div>
 
@@ -305,7 +312,7 @@
             </h1>
 
             <p class="text-silver text-base sm:text-lg max-w-xl leading-relaxed font-normal">
-              Final-year <span class="text-white font-medium">B.Tech CSE (Data Science)</span> student at <span class="text-white font-medium">Lovely Professional University</span>. Architecting AST-aware RAG agents, scalable Big Data pipelines, and high-impact BI &amp; marketing intelligence systems.
+              Architecting <span class="text-white font-medium">AST-aware RAG agents</span>, distributed <span class="text-white font-medium">Big Data pipelines</span>, and high-impact <span class="text-white font-medium">BI &amp; digital growth intelligence systems</span> that turn complex datasets into decisive business execution.
             </p>
 
             <!-- Hero Action Buttons -->
@@ -322,7 +329,7 @@
             </div>
           </div>
 
-          <!-- Right Column: Dramatic Geometric X-Beam Portrait Frame with Parallax -->
+          <!-- Right Column: Dramatic Geometric X-Beam Portrait Frame with Circular Medallion -->
           <div class="lg:col-span-5 flex justify-center">
             <div id="hero-tilt-wrapper" class="relative w-full max-w-[380px] sm:max-w-[420px] aspect-[4/5] flex items-center justify-center transition-transform duration-200 ease-out">
               <!-- Angular Crimson Light Beams ("X" Geometry) -->
@@ -330,78 +337,51 @@
               <div class="hero-beam-2 absolute w-[125%] h-[3px] rounded-full z-0"></div>
 
               <!-- Dark Glass Outer Frame -->
-              <div class="relative z-10 w-[86%] h-[90%] rounded-3xl bg-gradient-to-b from-[#16161d] to-[#09090c] border border-crimson/40 shadow-[0_25px_70px_rgba(229,9,20,0.3)] overflow-hidden flex flex-col justify-between p-5">
+              <div class="relative z-10 w-[86%] h-[90%] rounded-3xl bg-gradient-to-b from-[#16161d] via-[#0c0c10] to-[#070709] border border-crimson/40 shadow-[0_25px_70px_rgba(229,9,20,0.3)] overflow-hidden flex flex-col justify-between p-5">
                 <!-- Scanline Overlay -->
                 <div class="scanlines absolute inset-0 pointer-events-none z-20"></div>
 
                 <!-- Top HUD Bar -->
-                <div class="relative z-30 flex items-center justify-between font-mono text-[10px] text-silver uppercase tracking-widest">
-                  <span class="flex items-center gap-1.5 text-crimsonBright">
-                    <span class="w-1.5 h-1.5 rounded-full bg-crimsonBright"></span> SYS.ACTIVE
+                <div class="relative z-30 flex items-center justify-between font-mono text-[10px] text-white/90 uppercase tracking-widest">
+                  <span class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/10 text-crimsonBright">
+                    <span class="w-1.5 h-1.5 rounded-full bg-crimsonBright animate-ping"></span> SYS.ACTIVE
                   </span>
-                  <span>ID // VS-2026</span>
+                  <span class="px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md border border-white/10">AI // DATA // BI</span>
                 </div>
 
-                <!-- Stylized Futuristic AI/Data Engineer Vector Silhouette & Neural Crest -->
-                <div class="relative z-10 my-auto flex flex-col items-center justify-center">
-                  <svg viewBox="0 0 320 340" class="w-full h-auto drop-shadow-[0_12px_25px_rgba(229,9,20,0.35)]" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                      <radialGradient id="crimsonHalo" cx="50%" cy="42%" r="50%">
-                        <stop offset="0%" stop-color="#ff1e27" stop-opacity="0.55" />
-                        <stop offset="60%" stop-color="#e50914" stop-opacity="0.14" />
-                        <stop offset="100%" stop-color="#09090c" stop-opacity="0" />
-                      </radialGradient>
-                      <linearGradient id="suitGrad" x1="160" y1="165" x2="160" y2="335" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#1e1e26" />
-                        <stop offset="100%" stop-color="#09090c" />
-                      </linearGradient>
-                      <linearGradient id="rimLight" x1="80" y1="80" x2="240" y2="280" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#ff1e27" />
-                        <stop offset="50%" stop-color="#ffffff" stop-opacity="0.4" />
-                        <stop offset="100%" stop-color="#e50914" />
-                      </linearGradient>
-                    </defs>
+                <!-- Center Circular Portrait Medallion (Seamlessly frames circular headshot picofme (4).jpg) -->
+                <div class="relative z-20 my-auto flex items-center justify-center">
+                  <!-- Outer Dashed Orbital Ring -->
+                  <div class="w-56 h-56 sm:w-64 sm:h-64 rounded-full border border-dashed border-crimson/45 animate-slow-spin absolute"></div>
+                  <!-- Ambient Crimson Glow Behind Portrait -->
+                  <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-full bg-crimson/25 blur-xl absolute"></div>
 
-                    <!-- Glowing Neural Halo -->
-                    <circle cx="160" cy="145" r="120" fill="url(#crimsonHalo)" />
-                    <circle cx="160" cy="145" r="92" stroke="#e50914" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 6" />
-                    <circle cx="160" cy="145" r="112" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
-
-                    <!-- Orbiting Data Nodes -->
-                    <circle cx="72" cy="118" r="3.5" fill="#ff1e27" />
-                    <circle cx="248" cy="172" r="3.5" fill="#ff1e27" />
-                    <circle cx="225" cy="78" r="2.5" fill="#ffffff" fill-opacity="0.7" />
-                    <path d="M72 118 L112 135 M248 172 L208 155" stroke="#e50914" stroke-opacity="0.45" stroke-width="1" />
-
-                    <!-- Stylized Executive / Tech Portrait Silhouette -->
-                    <!-- Shoulders & Blazer -->
-                    <path d="M58 335 C62 252 94 214 134 205 L160 248 L186 205 C226 214 258 252 262 335 Z" fill="url(#suitGrad)" stroke="url(#rimLight)" stroke-width="1.5" />
-                    <!-- Inner Shirt / Crisp Lapel V -->
-                    <path d="M134 205 L160 268 L186 205 L173 198 L160 226 L147 198 Z" fill="#f4f4f6" fill-opacity="0.92" />
-                    <!-- Crimson Tie / Accent -->
-                    <path d="M156 226 L164 226 L167 262 L160 272 L153 262 Z" fill="#e50914" />
-                    <!-- Neck -->
-                    <path d="M144 174 L176 174 L179 208 L141 208 Z" fill="#181820" />
-                    <!-- Head & Hairline -->
-                    <path d="M124 122 C124 92 140 76 160 76 C180 76 196 92 196 122 C196 154 181 180 160 180 C139 180 124 154 124 122 Z" fill="#14141b" stroke="url(#rimLight)" stroke-width="1.5" />
-                    <!-- Styled Hair Crest -->
-                    <path d="M122 118 C119 88 136 66 164 66 C188 66 202 82 198 112 C192 94 178 88 160 88 C142 88 128 96 122 118 Z" fill="#09090d" stroke="#e50914" stroke-opacity="0.6" stroke-width="1" />
-                    <!-- Sleek Tech Eyewear Visor -->
-                    <rect x="131" y="116" width="24" height="12" rx="3" fill="#09090d" stroke="#ff1e27" stroke-width="1.4" />
-                    <rect x="165" y="116" width="24" height="12" rx="3" fill="#09090d" stroke="#ff1e27" stroke-width="1.4" />
-                    <line x1="155" y1="121" x2="165" y2="121" stroke="#ff1e27" stroke-width="1.4" />
-                  </svg>
+                  <!-- Circular Portrait Container -->
+                  <div class="relative w-48 h-48 sm:w-56 sm:h-56 rounded-full overflow-hidden border-2 border-crimson shadow-[0_0_35px_rgba(229,9,20,0.55)] bg-[#09090c] flex items-center justify-center">
+                    <img
+                      id="hero-portrait"
+                      src="picofme (4).jpg"
+                      alt="Vivek Sharma — AI/ML Engineer & Data Scientist"
+                      class="w-full h-full object-cover scale-[1.03] transition-transform duration-500 hover:scale-110"
+                      onerror="this.style.display='none'; document.getElementById('portrait-fallback').classList.remove('hidden');"
+                    />
+                    <!-- Fallback Monogram if image file is moved -->
+                    <div id="portrait-fallback" class="hidden flex flex-col items-center justify-center text-center p-4">
+                      <span class="font-display font-extrabold text-4xl text-white">VS</span>
+                      <span class="font-mono text-[9px] text-crimsonBright uppercase tracking-widest mt-1">VIVEK SHARMA</span>
+                    </div>
+                  </div>
                 </div>
 
                 <!-- Bottom Identity Overlay -->
-                <div class="relative z-30 bg-black/70 backdrop-blur-md border border-white/10 rounded-2xl p-3.5">
+                <div class="relative z-30 bg-black/75 backdrop-blur-md border border-white/10 rounded-2xl p-3.5">
                   <div class="flex items-center justify-between">
                     <div>
                       <p class="font-display font-bold text-sm text-white tracking-wide">VIVEK SHARMA</p>
                       <p class="font-mono text-[10px] text-silver">AI/ML • DATA ENGINEERING • BI</p>
                     </div>
                     <span class="px-2.5 py-1 rounded-lg bg-crimson/20 border border-crimson/50 font-mono text-[10px] text-crimsonBright font-semibold">
-                      LPU '26
+                      PRO
                     </span>
                   </div>
                 </div>
@@ -417,7 +397,7 @@
             <div class="font-display font-extrabold text-4xl sm:text-5xl text-white group-hover:text-crimsonBright transition-colors">
               <span class="stat-counter" data-target="10">0</span><span class="text-crimson">+</span>
             </div>
-            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver mt-2">Data &amp; AI Projects</p>
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver mt-2">Production AI &amp; Data Systems</p>
           </div>
 
           <div class="glass-card rounded-2xl p-6 text-center relative overflow-hidden group">
@@ -425,7 +405,7 @@
             <div class="font-display font-extrabold text-4xl sm:text-5xl text-white group-hover:text-crimsonBright transition-colors">
               <span class="stat-counter" data-target="20">0</span><span class="text-crimson">+</span>
             </div>
-            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver mt-2">NSS Events Led</p>
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver mt-2">Large-Scale Operations Led</p>
           </div>
 
           <div class="glass-card rounded-2xl p-6 text-center relative overflow-hidden group">
@@ -433,14 +413,14 @@
             <div class="font-display font-extrabold text-4xl sm:text-5xl text-white group-hover:text-crimsonBright transition-colors">
               <span class="stat-counter" data-target="50">0</span><span class="text-crimson">+</span>
             </div>
-            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver mt-2">Algorithms &amp; Pipelines</p>
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-silver mt-2">Algorithms &amp; ETL Pipelines</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         3. PROJECTS. SECTION (INTERACTIVE FILTER + 3D-STYLE CARDS + MODAL)
+         3. PROJECTS. SECTION (INTERACTIVE FILTER + CARDS + MODAL)
     ========================================================= -->
     <section id="projects" class="py-20 sm:py-28 relative">
       <div class="crimson-glow-orb w-[500px] h-[500px] rounded-full absolute top-24 left-1/2 -translate-x-1/2 opacity-65"></div>
@@ -453,7 +433,7 @@
             PROJECTS<span class="text-crimson">.</span>
           </h2>
           <p class="text-silver text-sm sm:text-base mt-3">
-            Selected AI, Data Engineering &amp; Web Systems engineered for real-world scale and decision intelligence.
+            Selected AI, Data Engineering &amp; Web Systems engineered for enterprise scale and decision intelligence.
           </p>
         </div>
 
@@ -475,7 +455,7 @@
 
         <!-- Projects Grid -->
         <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <!-- Cards populated via JS for clean interactivity & modal inspection -->
+          <!-- Cards populated via JS -->
         </div>
       </div>
     </section>
@@ -487,37 +467,37 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
-          <!-- Left Column: Bio & 2x2 Metadata Grid -->
+          <!-- Left Column: Executive Bio & 2x2 Metadata Grid -->
           <div class="lg:col-span-7 space-y-6 reveal">
-            <p class="font-mono text-xs uppercase tracking-[0.28em] text-crimson">IDENTITY &amp; BACKGROUND</p>
+            <p class="font-mono text-xs uppercase tracking-[0.28em] text-crimson">EXECUTIVE PROFILE</p>
             <h2 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl uppercase tracking-tight text-white">
               ABOUT VIVEK<span class="text-crimson">.</span>
             </h2>
 
             <p class="text-silver text-base sm:text-lg leading-relaxed">
-              Vivek Sharma is a final-year <span class="text-white font-semibold">B.Tech Computer Science &amp; Engineering (Data Science)</span> student at <span class="text-white font-semibold">Lovely Professional University</span> with a minor in <span class="text-white font-semibold">Marketing Management</span>. Blending deep technical execution in AI/ML, distributed data systems, and full-stack engineering with real-world leadership—having organized <span class="text-crimsonBright font-semibold">20+ National Service Scheme (NSS)</span> initiatives and created tech content for <span class="text-white font-semibold">Bug Biryani</span>.
+              Vivek Sharma is an <span class="text-white font-semibold">AI/ML Engineer, Data Scientist, and Digital Strategist</span> specializing in structure-aware LLM agents, distributed data pipelines, and business intelligence systems. Combining deep technical execution in Python, Spark, and predictive modeling with strategic expertise in <span class="text-white font-semibold">Marketing Management</span>, he has led <span class="text-crimsonBright font-semibold">20+ large-scale community and operational initiatives</span> and architects technical content for <span class="text-white font-semibold">Bug Biryani</span>.
             </p>
 
             <!-- 2x2 Metadata Grid -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
               <div class="glass-card rounded-2xl p-4 border-l-2 border-l-crimson">
-                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Location</span>
-                <span class="font-heading font-semibold text-sm sm:text-base text-white">Phagwara / Varanasi, India</span>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Base &amp; Mobility</span>
+                <span class="font-heading font-semibold text-sm sm:text-base text-white">India • Open to Relocation / Remote</span>
               </div>
 
               <div class="glass-card rounded-2xl p-4 border-l-2 border-l-crimson">
-                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Education</span>
-                <span class="font-heading font-semibold text-sm sm:text-base text-white">B.Tech CSE (Data Science), LPU</span>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Academic Credentials</span>
+                <span class="font-heading font-semibold text-sm sm:text-base text-white">B.Tech CSE (Data Science) &amp; Marketing Minor</span>
               </div>
 
               <div class="glass-card rounded-2xl p-4 border-l-2 border-l-crimson">
-                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Certifications</span>
-                <span class="font-heading font-semibold text-sm sm:text-base text-white">Oracle Cloud AI &amp; Foundations</span>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Cloud &amp; AI Credentials</span>
+                <span class="font-heading font-semibold text-sm sm:text-base text-white">Oracle Cloud Certified AI &amp; Foundations</span>
               </div>
 
               <div class="glass-card rounded-2xl p-4 border-l-2 border-l-crimson">
-                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Leadership</span>
-                <span class="font-heading font-semibold text-sm sm:text-base text-white">NSS Event Coordinator (20+ Events)</span>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-crimson block mb-1">Operations &amp; Leadership</span>
+                <span class="font-heading font-semibold text-sm sm:text-base text-white">Program Coordinator (20+ Initiatives Led)</span>
               </div>
             </div>
           </div>
@@ -541,14 +521,14 @@
                     <span class="w-3 h-3 rounded-full bg-amber-500/70"></span>
                     <span class="w-3 h-3 rounded-full bg-emerald-500/70"></span>
                   </div>
-                  <span class="font-mono text-[11px] text-silver">vivek@lpu-ds:~# status</span>
+                  <span class="font-mono text-[11px] text-silver">vivek@ai-core:~# status</span>
                 </div>
 
                 <!-- Live Status Badge -->
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/35 mb-5">
                   <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
                   <span class="font-mono text-[11px] font-bold tracking-wider text-emerald-300 uppercase">
-                    OPEN TO SDE / DATA / AI ROLES
+                    AVAILABLE FOR AI / DATA / SDE ROLES
                   </span>
                 </div>
 
@@ -557,13 +537,13 @@
                   <p><span class="text-crimson">$</span> <span class="text-white">whoami</span></p>
                   <p class="pl-3 text-white/90">Vivek Sharma — AI Engineer &amp; Data Strategist</p>
 
-                  <p class="pt-1"><span class="text-crimson">$</span> <span class="text-white">cat core_focus.json</span></p>
+                  <p class="pt-1"><span class="text-crimson">$</span> <span class="text-white">cat architecture_profile.json</span></p>
                   <div class="pl-3 text-xs bg-black/50 rounded-xl p-3.5 border border-white/5 space-y-1">
                     <p>{</p>
-                    <p class="pl-3">"<span class="text-crimsonBright">capstone</span>": "AST Codebase RAG Agent",</p>
+                    <p class="pl-3">"<span class="text-crimsonBright">flagship</span>": "AST Codebase RAG Agent",</p>
                     <p class="pl-3">"<span class="text-crimsonBright">stack</span>": ["Python", "Spark", "RAG", "BI"],</p>
-                    <p class="pl-3">"<span class="text-crimsonBright">minor</span>": "Marketing Management",</p>
-                    <p class="pl-3">"<span class="text-crimsonBright">creator</span>": "Bug Biryani"</p>
+                    <p class="pl-3">"<span class="text-crimsonBright">domain</span>": "AI + Data + Digital Growth",</p>
+                    <p class="pl-3">"<span class="text-crimsonBright">media</span>": "Bug Biryani"</p>
                     <p>}</p>
                   </div>
                 </div>
@@ -722,7 +702,7 @@
             <div class="accordion-content">
               <div class="accordion-inner px-6 pb-6 pt-1 border-t border-white/5">
                 <p class="text-silver text-sm sm:text-base leading-relaxed mb-4">
-                  Leveraging a formal Minor in Marketing Management to craft data-backed brand positioning, competitive retail audits, mobile-first social campaigns, and high-retention tech storytelling.
+                  Applying data-driven Marketing Management frameworks to craft brand positioning, competitive retail audits, mobile-first social campaigns, and high-retention tech storytelling.
                 </p>
                 <div class="flex flex-wrap gap-2">
                   <span class="px-3 py-1 rounded-full bg-crimson/15 border border-crimson/35 font-mono text-[11px] text-white">Brand Positioning</span>
@@ -880,7 +860,7 @@
         </div>
 
         <div id="toolkit-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5 sm:gap-4 reveal">
-          <!-- Toolkit items injected via JS with crisp custom SVG icons -->
+          <!-- Toolkit items injected via JS -->
         </div>
       </div>
     </section>
@@ -940,7 +920,7 @@
             </a>
 
             <!-- GitHub Card -->
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 flex items-center justify-between gap-4 group">
+            <a href="https://github.com/Vivek1175" target="_blank" rel="noopener noreferrer" class="glass-card rounded-2xl p-5 flex items-center justify-between gap-4 group">
               <div class="flex items-center gap-4">
                 <div class="w-12 h-12 rounded-xl bg-crimson/15 border border-crimson/40 flex items-center justify-center text-crimsonBright group-hover:bg-crimson group-hover:text-white transition">
                   <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -949,7 +929,7 @@
                 </div>
                 <div>
                   <span class="font-mono text-[10px] uppercase tracking-widest text-silver block">Code Repositories</span>
-                  <span class="font-heading font-bold text-sm sm:text-base text-white">GitHub / Repositories</span>
+                  <span class="font-heading font-bold text-sm sm:text-base text-white">GitHub / Vivek1175</span>
                 </div>
               </div>
               <span class="text-silver group-hover:text-crimsonBright transition">↗</span>
@@ -988,7 +968,7 @@
 
               <div>
                 <label for="sender-subject" class="block font-mono text-[11px] uppercase tracking-widest text-silver mb-2">Subject / Opportunity *</label>
-                <input type="text" id="sender-subject" required placeholder="SDE / Data Science Role, AI Collaboration, or Consulting" class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 text-white placeholder-white/30 text-sm focus:outline-none focus:border-crimson transition" />
+                <input type="text" id="sender-subject" required placeholder="AI/ML Engineering, Data Science Role, or Consulting" class="w-full px-4 py-3.5 rounded-xl bg-black/60 border border-white/10 text-white placeholder-white/30 text-sm focus:outline-none focus:border-crimson transition" />
               </div>
 
               <div>
@@ -1018,7 +998,7 @@
   <footer class="relative z-10 border-t border-white/10 bg-[#050507]/90 backdrop-blur-md py-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <p class="font-mono text-xs uppercase tracking-widest text-silver text-center sm:text-left">
-        © 2026 VIVEK SHARMA<span class="text-crimson">.</span> ALL RIGHTS RESERVED.
+        VIVEK SHARMA<span class="text-crimson">.</span> AI/ML &amp; DATA SYSTEMS ARCHITECTURE.
       </p>
 
       <a href="#home" class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card font-mono text-xs uppercase tracking-wider text-silver hover:text-white">
@@ -1151,7 +1131,6 @@
           this.x += this.vx + Math.sin(this.pulse) * 0.15;
           this.y += this.vy;
 
-          // Subtle mouse repulsion
           const dx = this.x - mouse.x;
           const dy = this.y - mouse.y;
           const dist = Math.sqrt(dx * dx + dy * dy);
@@ -1226,7 +1205,7 @@
           id: 1,
           title: 'Architecture-Aware Codebase RAG & Autonomous Refactoring Agent',
           category: 'ai',
-          categoryLabel: 'AI & RAG • B.Tech Capstone',
+          categoryLabel: 'AI & RAG • Flagship Engine',
           summary: 'Structure-aware code intelligence engine using Tree-sitter AST parsing and multi-agent LLM orchestration for safe codebase refactoring.',
           tags: ['Python', 'Tree-sitter', 'LLM Agents', 'AST Parsing'],
           highlights: [
@@ -1291,10 +1270,10 @@
           category: 'ai',
           categoryLabel: 'AI & DPI Architecture',
           summary: 'Comprehensive AI and Digital Public Infrastructure (DPI) solution blueprints addressing 12 national workforce problem statements.',
-          tags: ['AI/DPI Architecture', 'MyGov', 'NLP'],
+          tags: ['AI/DPI Architecture', 'National DPI', 'NLP'],
           highlights: [
             'Architected multilingual voice/AI workflows for unorganized worker onboarding and skill matching.',
-            'Solved 12 real-world problem statements aligned with Ministry of Labour & Employment / MyGov initiatives.'
+            'Solved 12 real-world problem statements aligned with national labor and digital public infrastructure initiatives.'
           ]
         },
         {
@@ -1314,7 +1293,7 @@
           title: 'Instagram Cellulographic Marketing Strategy',
           category: 'fullstack',
           categoryLabel: 'Digital & Brand Strategy',
-          summary: 'Mobile-first social content framework (MKT302) paired with a comparative retail brand audit of Zudio vs. Reliance Trends.',
+          summary: 'Mobile-first social content framework paired with a comparative retail brand audit of Zudio vs. Reliance Trends.',
           tags: ['Mobile Marketing', 'Brand Audit', 'Analytics'],
           highlights: [
             'Evaluated pricing velocity, store footfall positioning, and Gen-Z engagement loops between Zudio and Reliance Trends.',
@@ -1367,7 +1346,6 @@
           )
           .join('');
 
-        // Bind modal click events
         document.querySelectorAll('.project-card').forEach((card) => {
           card.addEventListener('click', () => {
             const id = Number(card.getAttribute('data-id'));
@@ -1506,7 +1484,6 @@
             if (entry.isIntersecting) {
               entry.target.classList.add('visible');
 
-              // Animate skill progress bars if inside skills section
               const skillBars = entry.target.querySelectorAll('.skill-fill');
               skillBars.forEach((bar) => {
                 bar.style.width = bar.getAttribute('data-width');
